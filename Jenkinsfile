@@ -36,4 +36,5 @@ pipeline {
         failure {
             echo 'Build fehlgeschlagen.'
         }
+    }
 }
